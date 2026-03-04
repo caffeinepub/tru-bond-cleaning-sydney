@@ -4,11 +4,11 @@ import { useMetaTags } from "../../hooks/useMetaTags";
 export function CarpetCleaningPage() {
   useMetaTags({
     title:
-      "Carpet Steam Cleaning Sydney | Bond Cleaning Carpet Service | Tru Bond Cleaning",
+      "Carpet Steam Cleaning Sydney | Bond Cleaning Carpet Service | Free Quote | Tru Bond Cleaning",
     description:
-      "Professional carpet steam cleaning in Sydney for your bond clean. Tru Bond Cleaning removes all stains, odours and allergens. Book today for a free quote.",
+      "Professional carpet steam cleaning in Sydney for your bond clean. Tru Bond Cleaning Sydney uses hot water extraction to remove all stains, odours and allergens. Most Sydney real estate agents require professional carpet cleaning as part of bond. Book online for a free quote!",
     keywords:
-      "carpet steam cleaning Sydney, carpet cleaning bond clean, professional carpet cleaning Sydney, hot water extraction Sydney",
+      "carpet steam cleaning Sydney, carpet cleaning bond clean Sydney, professional carpet cleaning Sydney, hot water extraction Sydney, bond cleaning carpet Sydney, carpet stain removal Sydney, carpet odour removal Sydney, cheap carpet cleaning Sydney, same day carpet cleaning Sydney, bond back carpet clean Sydney, end of lease carpet cleaning Sydney",
     canonicalPath: "/services/carpet-cleaning",
   });
 

@@ -4,11 +4,11 @@ import { useMetaTags } from "../../hooks/useMetaTags";
 export function EndOfLeasePage() {
   useMetaTags({
     title:
-      "End of Lease Cleaning Sydney | 100% Bond Back Guarantee | Tru Bond Cleaning",
+      "End of Lease Cleaning Sydney | Bond Cleaning | 100% Bond Back Guarantee | Tru Bond Cleaning",
     description:
-      "Professional end of lease cleaning in Sydney. Tru Bond Cleaning Sydney guarantees your bond back. Fixed price, fully insured, trusted by thousands.",
+      "Need end of lease cleaning in Sydney? Tru Bond Cleaning Sydney follows the real estate inspection checklist exactly — guaranteed bond back or we re-clean for free. Fixed price, fully insured. Book your bond clean online today!",
     keywords:
-      "end of lease cleaning Sydney, bond cleaning Sydney, vacate cleaning Sydney, end of tenancy cleaning, bond back guarantee",
+      "end of lease cleaning Sydney, bond cleaning Sydney, vacate cleaning Sydney, end of tenancy cleaning Sydney, bond back guarantee Sydney, exit cleaning Sydney, move out cleaning Sydney, lease end cleaning Sydney, bond clean checklist Sydney, real estate approved cleaning Sydney, bond cleaning cost Sydney, professional vacate cleaners Sydney, bond cleaning near me Sydney",
     canonicalPath: "/services/end-of-lease-cleaning",
   });
 

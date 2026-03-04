@@ -54,11 +54,12 @@ const suburbs = [
 
 export function AboutPage() {
   useMetaTags({
-    title: "About Tru Bond Cleaning Sydney | Professional Bond Cleaners",
+    title:
+      "About Tru Bond Cleaning Sydney | Trusted Bond Cleaners | Fully Insured & 5-Star Rated",
     description:
-      "Learn about Tru Bond Cleaning Sydney — your trusted bond cleaning specialists. Experienced, insured, and dedicated to getting your full bond back.",
+      "Tru Bond Cleaning Sydney is a fully insured, 5-star rated bond cleaning company serving all Sydney suburbs. We specialise in end of lease cleaning, carpet steam cleaning, oven and window cleaning with a 100% bond back guarantee. Meet the team that thousands of Sydney renters trust.",
     keywords:
-      "about Tru Bond Cleaning Sydney, professional bond cleaners Sydney, trusted cleaning company Sydney",
+      "about Tru Bond Cleaning Sydney, professional bond cleaners Sydney, trusted cleaning company Sydney, best bond cleaning Sydney, insured bond cleaners Sydney, 5 star bond cleaning Sydney, bond cleaning specialists Sydney, Tru Bond Cleaning reviews Sydney, experienced bond cleaners Sydney",
     canonicalPath: "/about",
     ogImage: "/assets/generated/about-team-tru-bond-cleaning.dim_800x500.jpg",
   });

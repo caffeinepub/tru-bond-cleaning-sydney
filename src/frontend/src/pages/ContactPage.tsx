@@ -65,11 +65,12 @@ const initialForm: FormState = {
 
 export function ContactPage() {
   useMetaTags({
-    title: "Contact Tru Bond Cleaning Sydney | Free Bond Cleaning Quote",
+    title:
+      "Get a Free Bond Cleaning Quote in Sydney | Book Online 24/7 | Tru Bond Cleaning",
     description:
-      "Contact Tru Bond Cleaning Sydney for a free, fixed-price bond cleaning quote. WhatsApp 0488841883 or fill in our easy online form.",
+      "Get a free, fixed-price bond cleaning quote in Sydney today. WhatsApp us on 0488 841 883 or fill in our easy online form. Tru Bond Cleaning Sydney serves all suburbs — fast response, no obligation. Book your bond clean online 24/7!",
     keywords:
-      "contact bond cleaning Sydney, free quote bond clean, book bond cleaning Sydney, Tru Bond Cleaning contact",
+      "bond cleaning quote Sydney, book bond cleaning Sydney, free quote bond clean Sydney, contact bond cleaners Sydney, online booking bond clean Sydney, bond cleaning price Sydney, cheap bond cleaning quote Sydney, same day bond clean booking Sydney, end of lease quote Sydney, Tru Bond Cleaning contact Sydney",
     canonicalPath: "/contact",
     ogImage: "/assets/generated/contact-tru-bond-cleaning.dim_800x400.jpg",
   });

@@ -4,11 +4,11 @@ import { useMetaTags } from "../../hooks/useMetaTags";
 export function OvenCleaningPage() {
   useMetaTags({
     title:
-      "Oven Cleaning Sydney | Deep Kitchen Clean for Bond | Tru Bond Cleaning",
+      "Oven Cleaning Sydney | Deep Kitchen Bond Clean | Grease Removal | Tru Bond Cleaning",
     description:
-      "Professional oven and kitchen cleaning in Sydney. Tru Bond Cleaning removes built-up grease and grime for your bond inspection. Book now for a free quote.",
+      "Professional oven and kitchen deep cleaning in Sydney for your bond inspection. Tru Bond Cleaning Sydney removes built-up grease and grime from ovens, stovetops, rangehoods and kitchen surfaces. Agents always check the oven — don't risk losing your bond. Book now for a free quote!",
     keywords:
-      "oven cleaning Sydney, oven deep clean Sydney, kitchen cleaning bond inspection, rangehood cleaning Sydney",
+      "oven cleaning Sydney, oven deep clean Sydney, kitchen cleaning bond inspection Sydney, rangehood cleaning Sydney, bond cleaning oven Sydney, stovetop cleaning Sydney, oven grease removal Sydney, kitchen degreasing Sydney, oven clean bond back Sydney, professional oven cleaning Sydney",
     canonicalPath: "/services/oven-cleaning",
   });
 

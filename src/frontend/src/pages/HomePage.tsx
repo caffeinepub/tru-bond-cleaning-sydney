@@ -252,11 +252,11 @@ Booking is quick and easy — just tell us your address, property size, and pref
 export function HomePage() {
   useMetaTags({
     title:
-      "Bond Cleaning Sydney | Expert End of Lease Cleaners | Tru Bond Cleaning",
+      "Bond Cleaning Sydney | #1 End of Lease Cleaners | 100% Bond Back Guarantee | Tru Bond Cleaning",
     description:
-      "Need bond cleaning in Sydney? Tru Bond Cleaning Sydney delivers 100% bond back guarantee. Professional end of lease cleaning, carpet & window cleaning. Call now!",
+      "Looking for bond cleaning in Sydney? Tru Bond Cleaning Sydney guarantees your full bond back. Trusted by thousands of Sydney renters. End of lease cleaning, carpet steam cleaning, oven & window cleaning. Fixed price, fully insured. Book online today!",
     keywords:
-      "bond cleaning Sydney, end of lease cleaning Sydney, bond back guarantee, vacate cleaning Sydney, carpet cleaning Sydney, professional bond cleaners",
+      "bond cleaning Sydney, end of lease cleaning Sydney, bond back guarantee Sydney, vacate cleaning Sydney, bond clean Sydney, exit cleaning Sydney, move out cleaning Sydney, carpet steam cleaning Sydney, window cleaning Sydney, oven cleaning Sydney, professional bond cleaners Sydney, cheap bond cleaning Sydney, same day bond cleaning Sydney, bond cleaning near me, end of tenancy cleaning Sydney, real estate approved bond clean, lease cleaning Sydney, bond clean cost Sydney, best bond cleaners Sydney",
     canonicalPath: "/",
   });
 

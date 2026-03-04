@@ -4,11 +4,11 @@ import { useMetaTags } from "../../hooks/useMetaTags";
 export function MoveInCleaningPage() {
   useMetaTags({
     title:
-      "Move In Cleaning Sydney | Fresh Start Cleaning Service | Tru Bond Cleaning",
+      "Move In Cleaning Sydney | Pre-Move Cleaning Service | Eco-Friendly | Tru Bond Cleaning",
     description:
-      "Move into a spotlessly clean home with Tru Bond Cleaning Sydney's move-in cleaning service. Book today for a fresh, hygienic start in your new place.",
+      "Move into a spotlessly clean, hygienic home with Tru Bond Cleaning Sydney's move-in cleaning service. Perfect for families with kids and pets — we use eco-friendly, non-toxic products. Bond cleaning specialists serving all Sydney suburbs. Book today for a fresh start!",
     keywords:
-      "move in cleaning Sydney, pre-move cleaning Sydney, new home cleaning Sydney, fresh start cleaning service",
+      "move in cleaning Sydney, pre-move cleaning Sydney, new home cleaning Sydney, move-in house cleaning Sydney, bond cleaning company Sydney, eco-friendly cleaning Sydney, family-safe cleaning Sydney, move in clean Sydney, new rental cleaning Sydney, professional house cleaning Sydney, cleaning before moving in Sydney",
     canonicalPath: "/services/move-in-cleaning",
   });
 

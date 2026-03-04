@@ -4,11 +4,11 @@ import { useMetaTags } from "../../hooks/useMetaTags";
 export function WindowCleaningPage() {
   useMetaTags({
     title:
-      "Window Cleaning Sydney | End of Lease Window Cleaners | Tru Bond Cleaning",
+      "Window Cleaning Sydney | Bond Clean Window Service | Streak-Free Guarantee | Tru Bond Cleaning",
     description:
-      "Professional window cleaning in Sydney for bond and end of lease cleans. Streak-free sparkling windows. Book Tru Bond Cleaning Sydney today.",
+      "Professional window cleaning in Sydney for bond and end of lease cleans. Tru Bond Cleaning Sydney delivers streak-free, crystal-clear windows — tracks, frames, sills and flyscreens included. Don't fail your bond inspection over dirty windows. Book today!",
     keywords:
-      "window cleaning Sydney, end of lease window cleaning Sydney, streak-free windows, bond clean window service",
+      "window cleaning Sydney, end of lease window cleaning Sydney, bond clean window service Sydney, streak-free window cleaning Sydney, window washing Sydney, bond cleaning windows Sydney, professional window cleaners Sydney, flyscreen cleaning Sydney, window frame cleaning Sydney, vacate window cleaning Sydney",
     canonicalPath: "/services/window-cleaning",
   });
 

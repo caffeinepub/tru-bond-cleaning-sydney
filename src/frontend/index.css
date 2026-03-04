@@ -1,0 +1,208 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   TRU BOND CLEANING SYDNEY — DESIGN TOKENS
+   OKLCH Color System
+   ============================================ */
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("/assets/fonts/CabinetGrotesk-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Brand colors (OKLCH L C H) */
+    /* Deep Navy #1a2e5a → oklch(0.28 0.09 255) */
+    --navy: 0.28 0.09 255;
+    /* Teal/Aqua #00b4d8 → oklch(0.72 0.14 215) */
+    --teal: 0.72 0.14 215;
+    /* Light teal for backgrounds */
+    --teal-light: 0.95 0.04 215;
+    /* Gold accent for highlights */
+    --gold: 0.78 0.12 75;
+
+    /* Semantic tokens */
+    --background: 0.99 0 0;
+    --foreground: 0.18 0.03 255;
+    --card: 0.99 0 0;
+    --card-foreground: 0.18 0.03 255;
+    --popover: 0.99 0 0;
+    --popover-foreground: 0.18 0.03 255;
+
+    /* Primary = Navy */
+    --primary: 0.28 0.09 255;
+    --primary-foreground: 0.99 0 0;
+
+    /* Secondary = Light Teal bg */
+    --secondary: 0.95 0.04 215;
+    --secondary-foreground: 0.28 0.09 255;
+
+    /* Muted */
+    --muted: 0.96 0.01 240;
+    --muted-foreground: 0.5 0.04 255;
+
+    /* Accent = Teal */
+    --accent: 0.72 0.14 215;
+    --accent-foreground: 0.99 0 0;
+
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Borders & inputs */
+    --border: 0.88 0.03 240;
+    --input: 0.92 0.02 240;
+    --ring: 0.72 0.14 215;
+
+    /* Chart colors */
+    --chart-1: 0.72 0.14 215;
+    --chart-2: 0.28 0.09 255;
+    --chart-3: 0.78 0.12 75;
+    --chart-4: 0.65 0.18 145;
+    --chart-5: 0.55 0.22 30;
+
+    /* Sidebar */
+    --sidebar: 0.28 0.09 255;
+    --sidebar-foreground: 0.99 0 0;
+    --sidebar-primary: 0.72 0.14 215;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.35 0.09 255;
+    --sidebar-accent-foreground: 0.99 0 0;
+    --sidebar-border: 0.38 0.07 255;
+    --sidebar-ring: 0.72 0.14 215;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Figtree", sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Cabinet Grotesk", sans-serif;
+  }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+@layer utilities {
+  .text-navy {
+    color: oklch(var(--navy));
+  }
+  .text-teal {
+    color: oklch(var(--teal));
+  }
+  .bg-navy {
+    background-color: oklch(var(--navy));
+  }
+  .bg-teal {
+    background-color: oklch(var(--teal));
+  }
+  .bg-teal-light {
+    background-color: oklch(var(--teal-light));
+  }
+  .bg-navy-dark {
+    background-color: oklch(0.18 0.07 255);
+  }
+  .border-teal {
+    border-color: oklch(var(--teal));
+  }
+  .border-navy {
+    border-color: oklch(var(--navy));
+  }
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.18 0.1 255 / 0.92) 0%,
+      oklch(0.28 0.09 255 / 0.85) 50%,
+      oklch(0.45 0.12 220 / 0.75) 100%
+    );
+  }
+  .section-gradient {
+    background: linear-gradient(180deg, oklch(0.97 0.02 240) 0%, oklch(0.99 0 0) 100%);
+  }
+  .teal-gradient {
+    background: linear-gradient(135deg, oklch(0.72 0.14 215) 0%, oklch(0.55 0.18 230) 100%);
+  }
+  .navy-gradient {
+    background: linear-gradient(135deg, oklch(0.28 0.09 255) 0%, oklch(0.18 0.07 255) 100%);
+  }
+}
+
+/* ============================================
+   SCROLL BEHAVIOUR
+   ============================================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.6s ease-out forwards;
+}
+
+/* Hero section overlay */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    oklch(0.15 0.1 255 / 0.88) 0%,
+    oklch(0.28 0.1 255 / 0.75) 60%,
+    oklch(0.55 0.14 215 / 0.5) 100%
+  );
+}
+
+/* Accordion styling */
+.accordion-item {
+  border-bottom: 1px solid oklch(var(--border));
+}
